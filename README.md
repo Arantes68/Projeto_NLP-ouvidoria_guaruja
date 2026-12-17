@@ -8,10 +8,6 @@ O pipeline automatiza todo o fluxo de processamento das manifestações enviadas
 
 Durante o processamento, as mensagens passam pelas etapas de ingestão, consolidação, limpeza, pré-processamento, classificação de sentimentos, geração automática de respostas e envio para um canal do Slack.
 
----
-
-# 🎯 Objetivos do Projeto
-
 - Automatizar a coleta de manifestações enviadas por turistas e moradores.
 - Aplicar técnicas de Processamento de Linguagem Natural (NLP).
 - Desenvolver um pipeline completo de tratamento de dados textuais.
