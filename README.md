@@ -450,28 +450,22 @@ final_triage_enriched.csv
 
 Foi implementada uma integração com a API do Slack para simular um ambiente corporativo.
 
+
+![teste](Positivo_slack.png)
+
+![teste](Positivo_slack_2.png)
+
+![teste](Negativo_slack.png)
+
+![teste](Negativo_slack_2.png)
+
+
 Cada manifestação processada é enviada automaticamente para um canal do Slack contendo:
 
 - Perfil do usuário;
 - Assunto;
 - Sentimento identificado;
 - Resposta sugerida pela IA.
----
-
-![teste](Positivo_slack.png)
-
----
-![teste](Positivo_slack_2.png)
-
----
-
-![teste](Negativo_slack.png)
-
----
-
-![teste](Negativo_slack_2.png)
-
----
 
 Fluxo:
 
