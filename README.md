@@ -135,7 +135,7 @@ send_to_slack_bot.py
 ![Arquitetura do Projeto](Arquitetura.png)
 
 ---
-##Registros do Form de Turistas e Moradores. Será feita a ingestão deles:
+## Registros do Form de Turistas e Moradores. Será feita a ingestão deles:
 
 ![Typeform_Workspace_3](Typeform_Workspace_3.png)
 
