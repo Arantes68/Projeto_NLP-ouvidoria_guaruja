@@ -212,6 +212,8 @@ Informações coletadas:
 ![Typeform_Mensagem](Typeform_Mensagem.png)
 
 ---
+![Typeform_Obrigado](Typeform_Obrigado.png)
+
 
 ## 2.2 Integração com a API do Typeform
 
