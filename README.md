@@ -1,4 +1,5 @@
 # 🏖️ Projeto de NLP — Ouvidoria Inteligente da Cidade de Guarujá
+---
 
 ## 📌 Objetivo do Projeto
 
@@ -132,6 +133,10 @@ send_to_slack_bot.py
 ```
 
 ![Arquitetura do Projeto](Arquitetura.png)
+
+---
+![requirements.png](requirements.png)
+
 
 ---
 
@@ -429,6 +434,8 @@ Resultado:
 llm_replies.csv
 ```
 
+![8-llm_generate_replies.png](8-llm_generate_replies.png)
+
 ---
 
 # 📋 9. Consolidação Final dos Dados
@@ -451,6 +458,8 @@ Resultado:
 final_triage_enriched.csv
 ```
 
+![7-postprocessing.png](7-postprocessing.png)
+
 ---
 
 # 💼 10. Integração com Slack
@@ -458,6 +467,7 @@ final_triage_enriched.csv
 ## 10.1 Desenvolvimento do send_to_slack_bot.py
 
 Foi implementada uma integração com a API do Slack para simular um ambiente corporativo de atendimento.
+Respondendo cada Turista ou Morador que registrou seu caso no forms.
 
 Cada manifestação processada é enviada automaticamente para um canal do Slack contendo:
 
@@ -467,13 +477,15 @@ Cada manifestação processada é enviada automaticamente para um canal do Slack
 - Resposta sugerida pela IA.
 
 ---
-
 ![Mensagem Positiva](Positivo_slack.png)
 
+---
 ![Mensagem Positiva 2](Positivo_slack_2.png)
 
+---
 ![Mensagem Negativa](Negativo_slack.png)
 
+---
 ![Mensagem Negativa 2](Negativo_slack_2.png)
 
 ---
@@ -509,6 +521,16 @@ Objetivo:
 
 Automatizar a execução periódica do pipeline, permitindo que novas manifestações sejam processadas sem intervenção manual.
 
+---
+
+![daily_pipeline.yml](daily_pipeline_yml.png)
+
+---
+
+![daily_pipeline.yml_2](daily_pipeline_yml_2.png)
+
+---
+
 ![GitActions_pipeline](GitActions_pipeline.png)
 
 ---
@@ -529,6 +551,24 @@ Ao final da execução do pipeline são produzidos os seguintes artefatos:
 | `final_triage.csv` | Resultado da classificação automática |
 | `llm_replies.csv` | Respostas geradas pela Inteligência Artificial |
 | `final_triage_enriched.csv` | Base final consolidada para análise e integração |
+
+---
+![unified_inbox.png](unified_inbox.png)
+
+---
+![unified_clean.png](unified_clean.png)
+
+---
+![unified_clean_2.png](unified_clean_2.png)
+
+---
+![final_triage.png](final_triage.png)
+
+---
+![final_triage_2.png](final_triage_2.png)
+
+---
+![final_triage_enriched.png](final_triage_enriched_2.png)
 
 ---
 
