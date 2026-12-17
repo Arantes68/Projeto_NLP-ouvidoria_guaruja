@@ -108,6 +108,7 @@ send_to_slack_bot.py
         ▼
 Slack
 ```
+![teste](Arquitetura.png)
 
 ---
 
@@ -169,6 +170,19 @@ Informações coletadas:
 
 ---
 
+![teste](Typeform_Workspace.png)
+
+---
+
+![teste](Typeform_Workspace_2.png)
+
+---
+
+![teste](Typeform_Workspace_3.png)
+
+
+---
+
 ## 2.2 Integração com a API do Typeform
 
 Foi implementada a integração com a API oficial do Typeform.
@@ -215,6 +229,9 @@ form_ingest.py
 
 CSV
 ```
+---
+
+![teste](1-form_ingest.png)
 
 ---
 
@@ -245,6 +262,9 @@ Resultado:
 ```
 unified_inbox.csv
 ```
+---
+
+![teste](2-merge_messages.png)
 
 ---
 
@@ -267,6 +287,10 @@ Processamentos realizados:
 
 ---
 
+![teste](3-preprocessing.png)
+
+---
+
 ## 5.2 Desenvolvimento do clean_and_annotate.py
 
 Responsável por:
@@ -282,6 +306,9 @@ Resultado:
 ```
 unified_clean.csv
 ```
+---
+
+![teste](4-clean_and_annotate.png)
 
 ---
 
@@ -308,6 +335,9 @@ Logistic Regression
 
 Modelo Treinado
 ```
+---
+
+![teste](6-train_sentiment.png)
 
 ---
 
@@ -357,13 +387,16 @@ Responsável por:
 - Realizar novas previsões;
 - Calcular a probabilidade de cada classe;
 - Classificar automaticamente cada manifestação.
+---
 
+![teste](5-predict.png)
+
+---
 Resultado:
 
 ```
 final_triage.csv
-```
-
+``
 ---
 
 # 💬 8. Geração Automática de Respostas com IA
@@ -378,6 +411,8 @@ A resposta considera:
 - Assunto da manifestação;
 - Conteúdo da mensagem;
 - Sentimento identificado.
+
+---
 
 Resultado:
 
@@ -421,6 +456,22 @@ Cada manifestação processada é enviada automaticamente para um canal do Slack
 - Assunto;
 - Sentimento identificado;
 - Resposta sugerida pela IA.
+---
+
+![teste](Positivo_slack.png)
+
+---
+![teste](Positivo_slack_2.png)
+
+---
+
+![teste](Negativo_slack.png)
+
+---
+
+![teste](Negativo_slack_2.png)
+
+---
 
 Fluxo:
 
