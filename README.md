@@ -1,20 +1,42 @@
-# 🏖️ Projeto de NLP — Ouvidoria da cidade de Guarujá
+# 🏖️ Projeto de NLP — Ouvidoria Inteligente da Cidade de Guarujá
 
 ## 📌 Objetivo do Projeto
 
-Este projeto foi desenvolvido com o objetivo de aplicar conceitos de **Processamento de Linguagem Natural (NLP)**, **Machine Learning**, **Engenharia de Dados** e **Integração de APIs**, simulando uma **Ouvidoria da cidade de Guarujá**.
+Este projeto foi desenvolvido com o objetivo de aplicar conceitos de **Processamento de Linguagem Natural (NLP)**, **Machine Learning**, **Engenharia de Dados** e **Integração de APIs**, simulando uma **Ouvidoria Inteligente da Cidade de Guarujá**.
 
 O pipeline automatiza todo o fluxo de processamento das manifestações enviadas por turistas e moradores, desde a coleta dos dados até a geração de respostas automáticas utilizando Inteligência Artificial.
 
-Durante o processamento, as mensagens passam pelas etapas de ingestão, consolidação, limpeza, pré-processamento, classificação de sentimentos, geração automática de respostas e envio para um canal do Slack.
+Durante o processamento, as mensagens passam pelas etapas de ingestão, consolidação, limpeza, pré-processamento, classificação de sentimentos, geração automática de respostas e envio automático para um canal do Slack.
 
-- Automatizar a coleta de manifestações enviadas por turistas e moradores.
-- Aplicar técnicas de Processamento de Linguagem Natural (NLP).
-- Desenvolver um pipeline completo de tratamento de dados textuais.
-- Classificar automaticamente o sentimento das manifestações.
-- Gerar respostas automáticas utilizando Large Language Models (LLMs).
-- Simular uma Ouvidoria Inteligente integrada ao Slack.
-- Produzir uma base estruturada para futuras análises e dashboards.
+---
+
+# 🎯 Objetivos do Projeto
+
+O projeto foi desenvolvido para simular uma solução inteligente de atendimento ao cidadão, automatizando o tratamento das manifestações enviadas para a Ouvidoria.
+
+Os principais objetivos são:
+
+- Automatizar a coleta de manifestações enviadas por turistas e moradores;
+- Aplicar técnicas de Processamento de Linguagem Natural (NLP);
+- Desenvolver um pipeline completo para tratamento de dados textuais;
+- Classificar automaticamente o sentimento das manifestações;
+- Gerar respostas automáticas utilizando Large Language Models (LLMs);
+- Simular uma Ouvidoria Inteligente integrada ao Slack;
+- Produzir uma base estruturada para futuras análises e dashboards;
+- Demonstrar a integração entre Engenharia de Dados, Machine Learning e Inteligência Artificial.
+
+---
+
+# 📈 Benefícios Esperados
+
+A solução proposta permite:
+
+- Automatizar parte do atendimento da Ouvidoria;
+- Reduzir o tempo de análise das manifestações;
+- Identificar rapidamente reclamações, elogios e sugestões;
+- Apoiar gestores na tomada de decisão;
+- Produzir dados organizados para indicadores e dashboards;
+- Simular um ambiente corporativo utilizando IA e automação.
 
 ---
 
@@ -55,13 +77,13 @@ Turista / Morador
       Typeform
         │
         ▼
- Typeform API
+   Typeform API
         │
         ▼
-form_ingest.py
+ form_ingest.py
         │
         ▼
-CSV individuais
+ CSV individuais
         │
         ▼
 merge_messages.py
@@ -106,9 +128,10 @@ final_triage_enriched.csv
 send_to_slack_bot.py
         │
         ▼
-Slack
+      Slack
 ```
-![teste](Arquitetura.png)
+
+![Arquitetura do Projeto](Arquitetura.png)
 
 ---
 
@@ -118,9 +141,7 @@ Slack
 
 Foi criada toda a estrutura inicial do projeto contendo os diretórios responsáveis pela organização do pipeline.
 
-Estrutura inicial:
-
-```
+```text
 Projeto_NLP-ouvidoria_guaruja/
 
 ├── data/
@@ -142,10 +163,10 @@ Foi criado um ambiente virtual Python para isolamento das dependências do proje
 
 Passos realizados:
 
-- Criação do ambiente virtual (venv)
-- Ativação do ambiente
-- Instalação das bibliotecas
-- Configuração do arquivo requirements.txt
+- Criação do ambiente virtual (venv);
+- Ativação do ambiente;
+- Instalação das bibliotecas;
+- Configuração do arquivo `requirements.txt`.
 
 ---
 
@@ -153,33 +174,32 @@ Passos realizados:
 
 ## 2.1 Desenvolvimento do Formulário
 
-Foi desenvolvido um formulário no Typeform simulando uma Ouvidoria do Turismo.
+Foi desenvolvido um formulário no Typeform simulando uma Ouvidoria da Cidade de Guarujá.
 
 O formulário permite o envio de manifestações por:
 
-- Turistas
-- Moradores
+- Turistas;
+- Moradores.
 
 Informações coletadas:
 
-- Nome
-- E-mail
-- Perfil do usuário
-- Assunto
-- Mensagem
+- Nome;
+- E-mail;
+- Perfil do usuário;
+- Assunto;
+- Mensagem.
 
 ---
 
-![teste](Typeform_Workspace.png)
+![Formulário](Typeform_Workspace.png)
 
 ---
 
-![teste](Typeform_Workspace_2.png)
+![Perguntas do Formulário](Typeform_Workspace_2.png)
 
 ---
 
-![teste](Typeform_Workspace_3.png)
-
+![Configuração do Formulário](Typeform_Workspace_3.png)
 
 ---
 
@@ -189,12 +209,12 @@ Foi implementada a integração com a API oficial do Typeform.
 
 Credenciais utilizadas:
 
-- Personal Access Token
-- Form ID
+- Personal Access Token;
+- Form ID.
 
 As informações são armazenadas no arquivo:
 
-```
+```text
 .env
 ```
 
@@ -214,24 +234,22 @@ Responsável por:
 
 Fluxo:
 
-```
+```text
 Typeform
-
-↓
-
+    │
+    ▼
 API
-
-↓
-
+    │
+    ▼
 form_ingest.py
-
-↓
-
+    │
+    ▼
 CSV
 ```
+
 ---
 
-![teste](1-form_ingest.png)
+![form_ingest](1-form_ingest.png)
 
 ---
 
@@ -239,7 +257,7 @@ CSV
 
 Foi implementado um mecanismo de paginação utilizando:
 
-```
+```text
 .typeform_cursor
 ```
 
@@ -259,12 +277,13 @@ O script realiza a consolidação desses arquivos em um único dataset.
 
 Resultado:
 
-```
+```text
 unified_inbox.csv
 ```
+
 ---
 
-![teste](2-merge_messages.png)
+![merge_messages](2-merge_messages.png)
 
 ---
 
@@ -276,18 +295,18 @@ Nesta etapa são aplicadas técnicas clássicas de NLP.
 
 Processamentos realizados:
 
-- Normalização Unicode
-- Conversão para letras minúsculas
-- Remoção de URLs
-- Remoção de e-mails
-- Remoção de caracteres especiais
-- Tokenização
-- Remoção de Stopwords
-- Lematização utilizando spaCy
+- Normalização Unicode;
+- Conversão para letras minúsculas;
+- Remoção de URLs;
+- Remoção de e-mails;
+- Remoção de caracteres especiais;
+- Tokenização;
+- Remoção de Stopwords;
+- Lematização utilizando spaCy.
 
 ---
 
-![teste](3-preprocessing.png)
+![preprocessing](3-preprocessing.png)
 
 ---
 
@@ -299,16 +318,17 @@ Responsável por:
 - Tratamento de valores nulos;
 - União entre assunto e mensagem;
 - Aplicação do pré-processamento;
-- Criação da coluna text_clean.
+- Criação da coluna `text_clean`.
 
 Resultado:
 
-```
+```text
 unified_clean.csv
 ```
+
 ---
 
-![teste](4-clean_and_annotate.png)
+![clean_and_annotate](4-clean_and_annotate.png)
 
 ---
 
@@ -320,48 +340,38 @@ Foi desenvolvido um pipeline de Machine Learning utilizando o Scikit-learn.
 
 Fluxo:
 
-```
+```text
 Texto
-
-↓
-
+   │
+   ▼
 TF-IDF
-
-↓
-
+   │
+   ▼
 Logistic Regression
-
-↓
-
+   │
+   ▼
 Modelo Treinado
 ```
+
 ---
 
-![teste](6-train_sentiment.png)
+![train_sentiment](6-train_sentiment.png)
 
 ---
 
 ## 6.2 Vetorização dos Textos
 
-Foi utilizada a técnica:
-
-**TF-IDF (Term Frequency – Inverse Document Frequency)**
-
-Responsável por transformar os textos em representações numéricas.
+Foi utilizada a técnica **TF-IDF (Term Frequency – Inverse Document Frequency)**, responsável por transformar textos em representações numéricas para utilização pelo algoritmo de Machine Learning.
 
 ---
 
 ## 6.3 Algoritmo de Machine Learning
 
-Foi utilizado o algoritmo:
+Foi utilizado o algoritmo **Logistic Regression**, responsável por classificar automaticamente as manifestações em:
 
-**Logistic Regression**
-
-Responsável por classificar automaticamente as mensagens em:
-
-- Positivo
-- Neutro
-- Negativo
+- Positivo;
+- Neutro;
+- Negativo.
 
 ---
 
@@ -369,7 +379,7 @@ Responsável por classificar automaticamente as mensagens em:
 
 Após o treinamento, o modelo é salvo automaticamente em:
 
-```
+```text
 models/sentiment.joblib
 ```
 
@@ -387,23 +397,24 @@ Responsável por:
 - Realizar novas previsões;
 - Calcular a probabilidade de cada classe;
 - Classificar automaticamente cada manifestação.
----
 
-![teste](5-predict.png)
-
----
 Resultado:
 
-```
+```text
 final_triage.csv
-``
+```
+
+---
+
+![predict](5-predict.png)
+
 ---
 
 # 💬 8. Geração Automática de Respostas com IA
 
 ## 8.1 Desenvolvimento do llm_generate_replies.py
 
-Após a classificação do sentimento, o projeto utiliza um Large Language Model (LLM) para gerar automaticamente uma resposta personalizada.
+Após a classificação do sentimento, o projeto utiliza um **Large Language Model (LLM)** para gerar automaticamente uma resposta personalizada.
 
 A resposta considera:
 
@@ -412,11 +423,9 @@ A resposta considera:
 - Conteúdo da mensagem;
 - Sentimento identificado.
 
----
-
 Resultado:
 
-```
+```text
 llm_replies.csv
 ```
 
@@ -430,15 +439,15 @@ Responsável por consolidar todas as etapas do pipeline em um único dataset.
 
 O arquivo final reúne:
 
-- Dados originais
-- Texto limpo
-- Sentimento previsto
-- Probabilidades da classificação
-- Resposta gerada pela IA
+- Dados originais;
+- Texto limpo;
+- Sentimento previsto;
+- Probabilidades da classificação;
+- Resposta gerada pela IA.
 
 Resultado:
 
-```
+```text
 final_triage_enriched.csv
 ```
 
@@ -448,17 +457,7 @@ final_triage_enriched.csv
 
 ## 10.1 Desenvolvimento do send_to_slack_bot.py
 
-Foi implementada uma integração com a API do Slack para simular um ambiente corporativo.
-
-
-![teste](Positivo_slack.png)
-
-![teste](Positivo_slack_2.png)
-
-![teste](Negativo_slack.png)
-
-![teste](Negativo_slack_2.png)
-
+Foi implementada uma integração com a API do Slack para simular um ambiente corporativo de atendimento.
 
 Cada manifestação processada é enviada automaticamente para um canal do Slack contendo:
 
@@ -467,21 +466,30 @@ Cada manifestação processada é enviada automaticamente para um canal do Slack
 - Sentimento identificado;
 - Resposta sugerida pela IA.
 
+---
+
+![Mensagem Positiva](Positivo_slack.png)
+
+![Mensagem Positiva 2](Positivo_slack_2.png)
+
+![Mensagem Negativa](Negativo_slack.png)
+
+![Mensagem Negativa 2](Negativo_slack_2.png)
+
+---
+
 Fluxo:
 
-```
+```text
 final_triage_enriched.csv
-
-↓
-
+        │
+        ▼
 send_to_slack_bot.py
-
-↓
-
+        │
+        ▼
 Slack Bot
-
-↓
-
+        │
+        ▼
 Canal da Ouvidoria
 ```
 
@@ -493,7 +501,7 @@ Foi configurado um workflow utilizando **GitHub Actions**.
 
 Arquivo:
 
-```
+```text
 .github/workflows/daily_pipeline.yml
 ```
 
@@ -501,11 +509,32 @@ Objetivo:
 
 Automatizar a execução periódica do pipeline, permitindo que novas manifestações sejam processadas sem intervenção manual.
 
+![GitActions_pipeline](GitActions_pipeline.png)
+
+---
+
+![GitActions_pipeline_rodadas](GitActions_pipeline_rodadas.png)
+
+---
+
+# 📊 Resultados Obtidos
+
+Ao final da execução do pipeline são produzidos os seguintes artefatos:
+
+| Arquivo | Finalidade |
+|----------|------------|
+| `unified_inbox.csv` | Consolidação das manifestações coletadas |
+| `unified_clean.csv` | Dados pré-processados para NLP |
+| `models/sentiment.joblib` | Modelo treinado de classificação de sentimentos |
+| `final_triage.csv` | Resultado da classificação automática |
+| `llm_replies.csv` | Respostas geradas pela Inteligência Artificial |
+| `final_triage_enriched.csv` | Base final consolidada para análise e integração |
+
 ---
 
 # 📁 Estrutura do Projeto
 
-```
+```text
 Projeto_NLP-ouvidoria_guaruja/
 
 ├── .github/
@@ -547,75 +576,79 @@ Projeto_NLP-ouvidoria_guaruja/
 
 # 🚀 Fluxo Completo do Pipeline
 
-```
+```text
 Usuário (Turista ou Morador)
-
-↓
-
+          │
+          ▼
 Preenche o formulário no Typeform
-
-↓
-
+          │
+          ▼
 API do Typeform
-
-↓
-
+          │
+          ▼
 Ingestão automática
-
-↓
-
+          │
+          ▼
 Consolidação dos arquivos
-
-↓
-
+          │
+          ▼
 Pré-processamento NLP
-
-↓
-
+          │
+          ▼
 Treinamento do modelo
-
-↓
-
+          │
+          ▼
 Classificação dos sentimentos
-
-↓
-
+          │
+          ▼
 Geração automática de resposta por IA
-
-↓
-
+          │
+          ▼
 Consolidação final dos resultados
-
-↓
-
+          │
+          ▼
 Envio automático para o Slack
-
-↓
-
+          │
+          ▼
 Equipe da Ouvidoria recebe a manifestação processada
 ```
 
 ---
 
+# 🚀 Próximas Melhorias
+
+Este projeto poderá evoluir com novas funcionalidades, como:
+
+- Dashboard interativo em Power BI;
+- Dashboard Web utilizando Streamlit;
+- Banco de dados PostgreSQL para armazenamento das manifestações;
+- Classificação automática por categorias (Infraestrutura, Limpeza, Segurança, Transporte, Eventos, Atendimento etc.);
+- Treinamento com um volume maior de dados reais;
+- Integração com Microsoft Teams e Outlook;
+- Deploy em ambientes de nuvem (AWS, Azure ou GCP);
+- Disponibilização de uma API REST para consumo externo.
+
+---
+
 # 🎯 Competências Demonstradas
 
-- Engenharia de Dados
-- Processamento de Linguagem Natural (NLP)
-- Machine Learning
-- Classificação de Sentimentos
-- Engenharia Analítica
-- Consumo de APIs REST
-- Automação de Pipelines
-- Integração com Typeform
-- Integração com OpenAI
-- Integração com Slack
-- Pré-processamento de Texto
-- Vetorização TF-IDF
-- Regressão Logística
-- spaCy
-- Pandas
-- Scikit-learn
-- GitHub Actions
-- Git
-- GitHub
-- Documentação Técnica
+- Engenharia de Dados;
+- Processamento de Linguagem Natural (NLP);
+- Machine Learning;
+- Classificação de Sentimentos;
+- Engenharia Analítica;
+- Consumo de APIs REST;
+- Automação de Pipelines;
+- Integração com Typeform;
+- Integração com OpenAI;
+- Integração com Slack;
+- Pré-processamento de Texto;
+- Vetorização TF-IDF;
+- Regressão Logística;
+- spaCy;
+- Pandas;
+- Scikit-learn;
+- GitHub Actions;
+- Git;
+- GitHub;
+- Documentação Técnica.
