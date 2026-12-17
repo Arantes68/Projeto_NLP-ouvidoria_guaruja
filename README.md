@@ -135,8 +135,9 @@ send_to_slack_bot.py
 ![Arquitetura do Projeto](Arquitetura.png)
 
 ---
-![requirements.png](requirements.png)
+![Typeform_Workspace_3](Typeform_Workspace_3.png)
 
+---
 
 ---
 
@@ -195,16 +196,19 @@ Informações coletadas:
 - Mensagem.
 
 ---
-
-![Formulário](Typeform_Workspace.png)
-
----
-
 ![Perguntas do Formulário](Typeform_Workspace_2.png)
 
 ---
+![Typeform_NomeCompleto](Typeform_NomeCompleto.png)
 
-![Configuração do Formulário](Typeform_Workspace_3.png)
+---
+![Typeform_Email](Typeform_Email.png)
+
+---
+![Typeform_Assunto](Typeform_Assunto.png)
+
+---
+![Typeform_Mensagem](Typeform_Mensagem.png)
 
 ---
 
